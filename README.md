@@ -1,0 +1,90 @@
+# Jose Photo Mounting Studio Website
+
+A responsive, single-page website for **José Photo Mounting Studio** in Kiambu, Kenya. The site introduces the studio's photography services, cyber services, booking process, opening hours, contact details, and location.
+
+## Features
+
+- Responsive navigation with an accessible mobile menu
+- Portrait, couples, family, fashion, cultural, and event photography sections
+- Printing and photo-mounting service information
+- Additional cyber and business services
+- Three-step session process
+- Google Forms booking link
+- Click-to-call phone link
+- Google Maps directions and listing links
+- Smooth in-page navigation and automatic copyright year
+- Mobile, tablet, and desktop layouts
+- Reduced-motion support
+
+## Technology
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- Google Fonts
+- Font Awesome
+
+No build tools or package installation are required.
+
+## Project Structure
+
+```text
+.
+├── index.html
+├── styles.css
+├── script.js
+├── README.md
+└── assets/
+    ├── jose-brand-poster.jpg
+    ├── jose-logo.png
+    └── studio-interior.jpg
+```
+
+## Run Locally
+
+### Option 1: Open directly
+
+Open `index.html` in a modern browser.
+
+### Option 2: Use a local server
+
+From the project folder, run:
+
+```powershell
+python -m http.server 8000
+```
+
+Then visit:
+
+```text
+http://localhost:8000
+```
+
+## Deployment
+
+The site can be hosted by any static web host.
+
+For GitHub Pages:
+
+1. Push the project to a GitHub repository.
+2. Open **Settings > Pages**.
+3. Set the deployment source to the repository's main branch.
+4. Choose the root directory and save.
+
+## Customization
+
+- Update page content and links in `index.html`.
+- Update colors, typography, spacing, and responsive layouts in `styles.css`.
+- Update the mobile menu behavior or footer year in `script.js`.
+- Replace or add images in the `assets/` folder and update their `src` values in `index.html`.
+
+## External Services
+
+The website connects to:
+
+- Google Forms for session bookings
+- Google Maps for directions and the studio listing
+- Google Fonts for DM Sans and Playfair Display
+- Font Awesome for interface icons
+
+An internet connection is needed to load the externally hosted fonts and icons.
