@@ -71,9 +71,9 @@ For GitHub Pages:
 3. Set the deployment source to the repository's main branch.
 4. Choose the root directory and save.
 
-### Render security headers
+### Optional Render security headers
 
-The page includes a Content Security Policy (CSP) as a meta tag. For stronger protection, configure it as an HTTP response header in the Render Dashboard: open the static site, go to **Settings > Headers**, and add these headers for the path `/*`:
+The page does not set a Content Security Policy (CSP). If you want to add one, configure it as an HTTP response header in the Render Dashboard: open the static site, go to **Settings > Headers**, and add these headers for the path `/*`:
 
 | Header | Value |
 | --- | --- |
