@@ -71,6 +71,18 @@ For GitHub Pages:
 3. Set the deployment source to the repository's main branch.
 4. Choose the root directory and save.
 
+### Render security headers
+
+The page includes a Content Security Policy (CSP) as a meta tag. For stronger protection, configure it as an HTTP response header in the Render Dashboard: open the static site, go to **Settings > Headers**, and add these headers for the path `/*`:
+
+| Header | Value |
+| --- | --- |
+| `Content-Security-Policy` | `default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data:; connect-src 'self'; form-action 'self'; upgrade-insecure-requests` |
+| `X-Content-Type-Options` | `nosniff` |
+| `Referrer-Policy` | `strict-origin-when-cross-origin` |
+
+Keep the CSP allowlist limited to services the site uses. If you add analytics or other third-party scripts, update the policy only for the specific origins they require.
+
 ## Customization
 
 - Update page content and links in `index.html`.
